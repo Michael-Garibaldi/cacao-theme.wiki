@@ -3,7 +3,7 @@ The second part of the fix (Emacs stack exchange [text](https://emacs.stackexcha
 
 I've tested it in mine  (Emacs 29.1 on macroshaft Windoblowz  (I'm currently rebuilding my Linux Box) ) and it works just fine!
 
-The code snippit is:
+The code snippet is:
 
 
    (defun set-buffer-variable-pitch ()
