@@ -16,6 +16,15 @@ The code snippet is:
       (set-face-attribute 'org-block-background nil :inherit 'fixed-pitch)
      )
 
+'''QUICK NOTE ABOUT 'org-block-background'''
+
+Depending on the org-mode you have, this function may be depreciated and throw an error.  If this happens, comment it out and it will run without that
+error.
+
+
+
+
+
    (add-hook 'org-mode-hook 'set-buffer-variable-pitch)
    (add-hook 'eww-mode-hook 'set-buffer-variable-pitch)
    (add-hook 'markdown-mode-hook 'set-buffer-variable-pitch)
